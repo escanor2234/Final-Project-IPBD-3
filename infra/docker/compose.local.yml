@@ -4,6 +4,7 @@ services:
     container_name: market_kafka
     ports:
       - "9092:9092"
+      - "29093:29093"
     environment:
       KAFKA_NODE_ID: 1
       KAFKA_PROCESS_ROLES: broker,controller

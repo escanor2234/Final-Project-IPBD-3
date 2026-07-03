@@ -13,9 +13,9 @@ The target variable is `target_direction`:
 
 | Model | Train rows | Test rows | Accuracy | F1 | Precision | Recall | ROC-AUC |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| logistic_regression | 16572 | 7104 | 0.5414 | 0.5240 | 0.5349 | 0.5414 | 0.5541 |
-| random_forest | 16572 | 7104 | 0.5286 | 0.5130 | 0.5208 | 0.5286 | 0.5459 |
-| gradient_boosted_trees | 16572 | 7104 | 0.5338 | 0.5266 | 0.5288 | 0.5338 | 0.5441 |
+| logistic_regression | 27483 | 11780 | 0.5475 | 0.4990 | 0.5368 | 0.5475 | 0.5481 |
+| random_forest | 27483 | 11780 | 0.5478 | 0.4802 | 0.5381 | 0.5478 | 0.5452 |
+| gradient_boosted_trees | 27483 | 11780 | 0.5416 | 0.4999 | 0.5285 | 0.5416 | 0.5358 |
 
 ## Champion model
 
@@ -63,3 +63,16 @@ The current dataset uses a limited historical window and a simple target. Future
 - `avg_sentiment_score`
 - `positive_news_count`
 - `negative_news_count`
+- `open_close`
+- `low_high`
+- `daily_return_1`
+- `daily_return_5`
+- `daily_return_20`
+- `ma_20_ratio`
+- `ma_50_ratio`
+- `ma_100_ratio`
+- `ma_200_ratio`
+- `daily_volatility_20`
+- `volume_surprise_20`
+- `dividends`
+- `stock_splits`

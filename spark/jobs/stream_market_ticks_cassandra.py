@@ -129,14 +129,21 @@ def write_batch_to_cassandra(batch_df, batch_id: int):
 
 
 def main():
+    import pyspark
+    pyspark_ver = pyspark.__version__
+    scala_ver = "2.13" if pyspark_ver.startswith("4") else "2.12"
+    kafka_package = f"org.apache.spark:spark-sql-kafka-0-10_{scala_ver}:{pyspark_ver}"
+
     spark = (
         SparkSession.builder
         .appName("market-ticks-cassandra-writer")
         .master("local[*]")
+        .config("spark.jars.packages", kafka_package)
         .config("spark.sql.shuffle.partitions", "4")
         .config("spark.sql.session.timeZone", "UTC")
         .getOrCreate()
     )
+
 
     spark.sparkContext.setLogLevel("WARN")
 

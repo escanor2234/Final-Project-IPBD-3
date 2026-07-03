@@ -364,7 +364,7 @@ def build_consumer(bootstrap_servers, topics, group_id):
         {
             "bootstrap.servers": bootstrap_servers,
             "group.id": group_id,
-            "auto.offset.reset": "latest",
+            "auto.offset.reset": "earliest",
             "enable.auto.commit": True,
         }
     )
